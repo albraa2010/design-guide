@@ -2,6 +2,24 @@
 
 مستخرج من ٩ أدوات مفتوحة المصدر (تويتة Diko، ١ يناير ٢٠٢٧)، ومطبَّق فعليًا على صفحتين: `english-exam` و `booklet3d`.
 
+## فهرس الدليل
+
+| القسم | إيه فيه |
+|---|---|
+| ٠ | تشيك ليست إجبارية قبل أي شغل جديد |
+| ١ | الأدوات التسعة (تويتة Diko) |
+| ٢ | اللي بنستخدمه فعليًا |
+| ٣ | القواعد |
+| ٤ | إيه يتطبق على إيه (صفحات / فيديوهات) |
+| ٥ | تشيك ليست قبل النشر |
+| ٦ | مكتبات UI وكومبوننتس |
+| ٧ | أدوات ومهارات وريبوهات |
+| ٨ | مراجع الحركة للفيديو |
+| ٩ | تصنيف سريع لأي أداة |
+| ١٠ | ألعاب المتصفح |
+| ١١ | مواقع تصميم وإلهام |
+| ١٢ | التويتات المحفوظة |
+
 ## ٠) تشيك ليست قبل أي شغل جديد — ابدأ من هنا
 
 قاعدة براء (١ يناير ٢٠٢٧): قبل أي ملف أو فيديو أو صورة أو صفحة جديدة، راجع مكتبة المراجع كلها، اختار الأنسب للشغل ده، واكتب في التقرير استخدمت إيه وليه.
@@ -69,7 +87,7 @@ React Bits و Motion و React Three Fiber متستخدمينش، لأن صفحا
 - [ ] الحجم معقول، ومفيش مكتبة ضخمة اتضافت من غير داعي.
 - [ ] لقطة قبل/بعد محفوظة.
 
-## ٦) مراجع إضافية — قائمة ١ (٨ مكتبات)
+## ٦) مكتبات UI وكومبوننتس (٨ مكتبات)
 
 المفتاح: ✅ ينفع في صفحة ساكنة · ❌ محتاج React · 🎬 فيديو · 📐 مهارة قواعد · ⚠️ ينفع بـ CDN بس
 
@@ -86,7 +104,7 @@ React Bits و Motion و React Three Fiber متستخدمينش، لأن صفحا
 
 > ملاحظة: اللينك المكتوب في القايمة «recodmee.com» مش شغال؛ الصح recordmee.com (وبيشتغل عليه design.recordmee.com كمان).
 
-## ٧) مراجع إضافية — قائمة ٢ (٢٠ أداة)
+## ٧) أدوات ومهارات وريبوهات (٢٠ أداة)
 
 | # | الاسم | اللينك | وظيفتها | التصنيف |
 |---|-------|--------|---------|---------|
@@ -96,19 +114,19 @@ React Bits و Motion و React Three Fiber متستخدمينش، لأن صفحا
 | 4 | Astryx | https://github.com/meta/astryx | نظام تصميم من ميتا (React 19 + StyleX، بيتا) | ❌ |
 | 5 | shadcn/ui | https://ui.shadcn.com | كومبوننتس React | ❌ |
 | 6 | Lucide | https://lucide.dev | أيقونات SVG | ✅ (SVG inline) |
-| 7 | Uiverse Galaxy | https://uiverse.io | عناصر CSS/HTML جاهزة | ✅ (CSS) |
+| 7 | Uiverse Galaxy | https://github.com/uiverse-io/galaxy | أكبر مكتبة UI مجتمعية مفتوحة (١٥.٨ ألف نجمة) | ✅ (CSS) |
 | 8 | NumberFlow | https://number-flow.barvian.me | أرقام متحركة (React/Vue/Svelte/JS) | ⚠️ |
 | 9 | Motion | https://motion.dev | أنيميشن، فيه نسخة JS عادية | ⚠️ |
-| 10 | Embla Carousel | https://www.embla-carousel.com | سلايدر JS خفيف | ⚠️ |
+| 10 | Embla Carousel | https://github.com/davidjerleke/embla-carousel | سلايدر خفيف بحركة سلسة وسحب دقيق | ⚠️ |
 | 11 | Make Interfaces Feel Better | https://github.com/jakubkrehel/make-interfaces-feel-better | تفاصيل الإحساس: hover، حدود متداخلة، ظلال، مساحات لمس | 📐 ✅ |
 | 12 | GSAP Skills | https://github.com/greensock/gsap-skills | مهارات GSAP الرسمية للوكيل | 🎬 (+ CDN للصفحات) |
 | 13 | React Bits | https://reactbits.dev | حركة وتفاعل | ❌ (مكرر مع قائمة ١) |
 | 14 | Three.js | https://threejs.org | 3D في المتصفح | ⚠️ (تقيل ~600KB) |
 | 15 | React Three Fiber | https://github.com/pmndrs/react-three-fiber | 3D جوه React | ❌ |
 | 16 | Claude Code Game Studios | https://github.com/Donchitos/Claude-Code-Game-Studios | إعداد Claude Code لصناعة ألعاب (٤٩ وكيل) | ❌ مش للويب |
-| 17 | OpenMontage | https://openmontage.com | «Git للمونتاج» تتبّع نسخ الفيديو | 🎬 |
+| 17 | OpenMontage | https://github.com/OpenMontageInc/OpenMontage | إنتاج ومونتاج فيديو بوكيل AI (٩٢.٥ ألف نجمة) | 🎬 |
 | 18 | Remotion Skills | https://github.com/remotion-dev/skills | فيديو بالكود (Remotion) | 🎬 |
-| 19 | HyperFrames | https://hyperframes.studio | محرر فيديو AI | 🎬 |
+| 19 | HyperFrames | https://github.com/heygen-com/hyperframes | محرر فيديو AI مفتوح المصدر من HeyGen (١١٨ ألف نجمة) | 🎬 |
 | 20 | Playwright | https://playwright.dev | فحص الصفحة وتشغيل المتصفح آليًا | 🔍 للفحص قبل النشر |
 
 ## ٨) الفيديوهات: مراجع الحركة
@@ -142,6 +160,39 @@ React Bits و Motion و React Three Fiber متستخدمينش، لأن صفحا
 | 2 | Recordmee | https://recordmee.com | معرض تصميمات، تضغط على أي تصميم تحمّل كود Next.js + Tailwind + prompt + design.md | لما تصميم يعجبنا ونحتاج نفهم إزاي اتبني، أو ناخد design.md كمرجع أسلوب |
 | 3 | Skill Lounchpad | https://skill.lounchpad.com | نفس مكتبة Recordmee بس مصنّفة بالمجال (SaaS، مالية، صحة، سفر، عقارات…) + سكيل للوكيل من زرار Get the Skill | عند بداية مشروع جديد: ندور على مرجع من نفس المجال بدل مرجع عام |
 | 4 | Recent Design | https://recent.design | جاليري إلهام تصميم عالمي متجدد + قسم وظائف تصميم | مرجع بصري سريع ومتابعة اتجاهات حديثة، مش للتنفيذ المباشر |
+| 6 | SceneAI (مكتبة برومبتات) | https://sceneai.art | مكتبة برومبتات جاهزة لأقسام صفحات وlanding pages متحركة (نسخ ولصق) | لما نبدأ صفحة هبوط أو هيرو ونحتاج وصف جاهز للشكل |
 | 5 | Font in Logo | https://fontinlogo.com | تعرف الخط المستخدم في لوجو أو تايتل فيلم/لعبة مشهور، وتعمل لوجو بيه في المتصفح | لما نعمل ثمنيل أو هوية ونحتاج خط قريب من إحساس البراندات الكبيرة |
 
 طريقة الاستخدام: نتفرج الأول، نختار مرجع واحد أو اتنين بالكتير، ونكتب في التقرير المرجع اللي اتاخد والسبب — من غير نسخ تصميم حرفيًا.
+
+## ١٢) التويتات المحفوظة
+
+كل تويتة بعتها براء بتتحفظ هنا بتاريخها ولينكها وملخصها وأدواتها، وأي أداة تنفع تتحول لبند في الأقسام فوق.
+
+### ١) ٩ ريبوهات = استوديو تصميم كامل — @Diko6677 — ١ يناير ٢٠٢٧
+https://x.com/Diko6677/status/2138900533369082359
+**الملخص:** ٩ مشاريع مفتوحة المصدر تغطي مسار التصميم كله: قواعد جمال وUX، مقاومة شكل الـ AI، كانفاس تصميم، حركة و3D، وفحص بصري في المتصفح.
+**الأدوات:** UI/UX Pro Max · Awesome DESIGN.md · Impeccable · Hallmark · Open Design · React Bits · Motion · React Three Fiber · Chrome DevTools MCP — (القسم ١).
+
+### ٢) ٨ مكتبات ترفع مستوى أي بناء AI — @Ethanm876 — ٣١ ديسمبر ٢٠٢٦
+https://x.com/Ethanm876/status/2138681732157280653
+**الملخص:** مكتبات كومبوننتس وتأثيرات جاهزة (أغلبها React) بتخلي الشكل أسرع وأحسن.
+**الأدوات:** recodmee.com (٣٠٠+ كومبوننت React) · design.recordmee.com (تشارتس متحركة) · lounchpad.com (سكشنز جريئة) · beui.dev · coss.com/ui · magicui.design · reactbits.dev · github.com/rolldot/rolldot — (القسمان ٦ و٧). التويتة بتقول ٩ والمذكور ٨.
+
+### ٣) ٥ مواقع لو بتصمم بالـ AI — @Ethanm876 — ٣١ ديسمبر ٢٠٢٦
+https://x.com/Ethanm876/status/2138750468935606737
+**الملخص:** خمس مواقع مرجعية: تصميمات بريميوم، مواقع جايزات، ٣٠٠ سكيل جاهز، جاليري إلهام، وخطوط البراندات العالمية.
+**الأدوات:** inspora.design · recordmee.com · skill.lounchpad.com · recent.design · fontinlogo.com — (القسم ١١، واتفتحت كلها فعليًا).
+
+### ٤) ٢٠ ريبو GitHub ضد شكل الـ AI — @lwssfxhj — ٣١ ديسمبر ٢٠٢٦
+https://x.com/lwssfxhj/status/2138764639466860963
+**الملخص:** ٢٠ ريبو بأكثر من ١.١ مليون نجمة، مقسّمين ٦ مجموعات: جمال وUX، كومبوننتس جاهزة، تفاعل وأرقام متحركة، حركة سينمائية و3D، ألعاب وفيديو، وفحص ذاتي.
+**الأدوات:** Taste Skill · Impeccable · Unslop Anything · Astryx · shadcn/ui · Lucide · Uiverse Galaxy · NumberFlow · Motion · Embla Carousel · Make Interfaces Feel Better · GSAP Skills · React Bits · Three.js · React Three Fiber · Claude Code Game Studios · OpenMontage · Remotion Skills · HyperFrames · Playwright — (الأقسام ٦، ٧، ٨).
+**منهجية التويتة اللي بنمشي عليها:** قبل التنفيذ ٣ اتجاهات شكل مختلفة، توحيد الألوان والخطوط والمسافات والحركة، اختيار المكتبات حسب المهمة، فحص في متصفح حقيقي، وتثبيت القواعد في ملف AGENTS.md.
+
+### ٥) ٥ مصادر لكل vibe coder — @ahmedscen — ١ يناير ٢٠٢٧
+https://x.com/ahmedscen/status/2138880629689475104
+**الملخص:** خمسة مصادر: مكتبة برومبتات بصرية، دليل مهارات وكلاء، وثلاث منصات بناء مواقع بالـ AI.
+**الأدوات:** sceneai.art · skills.sh · v0.dev · bolt.new · lovable.dev — (القسم ١١ وبنود التشيك ليست).
+
+**ملاحظة:** التويتات اللي مش تصميمية (زي تويتة الصورة/الترفيه) مش محفوظة هنا.
